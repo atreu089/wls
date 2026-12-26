@@ -1,4 +1,7 @@
-<h1 align="center">wls</h1>
+<p align="center">
+  <img src="banner.svg" alt="wls" width="520">
+</p>
+
 
 `wls` is a lightweight directory listing tool for Windows, written in Python. It lists the contents of the current folder, placing directories before files and sorting names without regard to case.
 
